@@ -5,5 +5,5 @@ Walkability,Street views; annual OSM,UPerNet–Swin; walking-network analysis,"C
 Safety,Chicago incident records,Geocoding and incident aggregation,Reported incident and interpersonal-violence densities,Safety versus danger and disorder,D4
 Vitality,Annual OSM venues,Opportunity density; Shannon diversity,Activity-opportunity density and four-group diversity,Lively versus inactive local experience,D6
 Heat,Landsat,Summer mean/P90; quality filtering,Mean and 90th-percentile land-surface temperature,Thermal comfort versus oppressive heat,D7
-Air quality,EPA AQS,Annual IDW concentrations,"NO₂, O₃ and PM₂.₅ concentrations",Clean versus polluted air experience,D8
+Air quality,EPA AQS,Annual IDW,"NO₂, O₃ and PM₂.₅ concentrations",Clean versus polluted air experience,D8
 Traffic,Regional traffic records,Inverse annual mean speed,Inverse regional mean speed,Traffic ease versus congestion and disturbance,D10
