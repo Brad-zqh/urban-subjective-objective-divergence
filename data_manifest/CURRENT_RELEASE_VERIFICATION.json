@@ -1,0 +1,15 @@
+{
+  "status": "PASS_current_code_release",
+  "source_files": 128,
+  "python_files_parsed": 137,
+  "tests_python312": "22 passed, 1 optional torch module skipped",
+  "tests_torch_runtime": "10 passed",
+  "historical_manifest_checks": "PASS18 renderers/46tables",
+  "private_records_included": false,
+  "Word_generators_included": false,
+  "new_training": 0,
+  "new_inference": 0,
+  "full_empirical_rerun": false,
+  "previous_actual_core_parity": "Public v0.2.0 operators retained; only video torch import deferred to CUDA projection call",
+  "source_tree_portability": "Standalone operators tested; workspace stage schemas require authorised external inputs, assets and local adapter configuration"
+}

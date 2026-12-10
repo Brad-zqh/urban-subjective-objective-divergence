@@ -1,3 +1,7 @@
+## 0.3.0 — current eight-domain workflow
+
+Added executed MM operators, current video preparation, fitting-reference measurement, source-specific multimodal pipelines, explanations, community/equity, seven-target planning, diagnostics and plotting sources. Retained historical V211 material with explicit version separation. No study records, checkpoints or Word builders added.
+
 # Changelog
 
 ## Unreleased — V211 release candidate

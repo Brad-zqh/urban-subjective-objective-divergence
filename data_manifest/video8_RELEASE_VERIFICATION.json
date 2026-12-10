@@ -1,0 +1,11 @@
+{
+  "status": "PASS_code_only_release",
+  "video_normalization_cases": 128,
+  "video_normalization_max_error": 0.0,
+  "metric_directions": 960,
+  "metric_max_error": 2.842170943040401e-14,
+  "model_GPU_parity": "Six actual cold checkpoint predictions matched exactly; actual CUDA forward/backward verified.",
+  "private_data_released": false,
+  "Word_generators_released": false,
+  "scope": "Executed MM model/training and video8 preparation, scoring definitions, selected portable statistical figure functions; full private acquisition and external baselines excluded."
+}

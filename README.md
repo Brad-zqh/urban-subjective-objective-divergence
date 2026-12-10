@@ -1,3 +1,23 @@
+# Urban environmental perception gaps and mental health
+
+## Current analysis: eight environmental dimensions and MM-GTGNNWR
+
+The current analysis code is in [`src/mm_gtgnnwr`](src/mm_gtgnnwr) and [`workflow_workspace`](workflow_workspace). The latter preserves the study's source-specific processing stages and analysis scripts, with a provenance manifest linking public files to the executed source hashes. It covers text/ABSA and large-model checks, image/video extraction, fitting-side O/S/D measurement, geographic training and scoring, integrated gradients, local sensitivities, graph-message perturbations, community contrasts, seven planning targets at three intensities, residual diagnostics and statistical figures.
+
+Start with [CURRENT_WORKFLOW.md](docs/CURRENT_WORKFLOW.md). The standalone operators retain the executed MM architecture and training loop, and existing checkpoint-parity checks are in [video8_RELEASE_VERIFICATION.json](data_manifest/video8_RELEASE_VERIFICATION.json). `workflow_workspace` is a research source tree, not an automatic downloader or a single-command empirical rerun. External source tables, model assets and provider permissions are required. No experiment is launched by installation.
+
+The older V211 files below are retained as historical material; they are not the current eight-domain measurement or checkpoint version. Current results remain proxy analyses (`formal=false`). Numerical metrics retain all registered comparisons and extreme predictions. No claim that MM wins every comparison is imposed on the data.
+
+```bash
+pip install -e ".[figures,test]"
+pytest -q
+python scripts/plot_source_tables.py --help
+```
+
+Deep-learning training additionally requires a compatible CUDA PyTorch installation; CPU fallback is not used. Provider media, private feature arrays, held targets, checkpoints, credentials, proprietary Helvetica files, Word builders and manuscript automation are not included. External comparator implementations retain their own licences and acquisition requirements.
+
+## Historical release documentation
+
 # Urban environmental subjective–objective divergence and mental health
 
 This repository accompanies our study of how measured urban conditions and

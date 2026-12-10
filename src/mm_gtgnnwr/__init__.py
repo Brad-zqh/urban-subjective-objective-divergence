@@ -8,3 +8,5 @@ PROXY_ANALYSIS = True
 FORMAL = False
 
 __all__ = ["ANALYSIS_VERSION", "FORMAL", "PROXY_ANALYSIS", "__version__"]
+
+CURRENT_ANALYSIS_VERSION = "video8_alignment_20261208"
