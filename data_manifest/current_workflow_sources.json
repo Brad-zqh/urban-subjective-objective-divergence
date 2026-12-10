@@ -7,7 +7,7 @@
       "path": "workflow_workspace/project/workstreams/RQ2_model/engineering_v210/build_unified_text_semantic_scores_v1.py",
       "stage": "measurement",
       "original_sha256": "cf5d130773a804cc75da6637efda2d1f01a0c02a9487170aca001abac991aa9f",
-      "public_sha256": "ed4f629284b45f00ebc570b85da3003ca716b9ade4bf74f76dcdf4deecafe3d8",
+      "public_sha256": "fa183d9d728314213e0d15e5af0fe0d6ad5238f7471686015073694eeac02816",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -17,7 +17,7 @@
       "path": "workflow_workspace/author_visual_refinement_current/figure_code/benchmark.py",
       "stage": "statistical_visualization",
       "original_sha256": "2f6422028a5d4717333244dc57ac9cbcb4763bdbe7835753a7a9d661cdc67b0c",
-      "public_sha256": "24e6c7fa262d393b081d62599a060c6e7fb8b8ec9606bf1243811558c842d73c",
+      "public_sha256": "e5b2133a78a4c42b4fd699974497222414f4d69d5738dac3d856d28da85023fc",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -27,7 +27,7 @@
       "path": "workflow_workspace/author_visual_refinement_current/figure_code/draw_community.py",
       "stage": "statistical_visualization",
       "original_sha256": "e31dd495290c40b86227a6fe7108667410bd71c418c5c303196e56a3d480e386",
-      "public_sha256": "cf171c67b701f893dbb6532f938d79dcf6b34ef6698442b5ace47a1c77961c41",
+      "public_sha256": "2a17d161b8cef357bc5b8340aec9e4b327778979b915dbc97043c2d862002a2b",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -37,7 +37,7 @@
       "path": "workflow_workspace/author_visual_refinement_current/figure_code/fig3.py",
       "stage": "statistical_visualization",
       "original_sha256": "5a364e747dc21c30c66993a9ca6e17253ee958bd3a445f00909e699744d8672e",
-      "public_sha256": "84c220464cbd2422788a792a8de41c0b0f33c7ec6e0f07db172be154ae135e9a",
+      "public_sha256": "c6acc1109ec0452f6712bfa0219f78077514baf179a74190126591794db18576",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -47,7 +47,7 @@
       "path": "workflow_workspace/author_visual_refinement_current/figure_code/fig4.py",
       "stage": "statistical_visualization",
       "original_sha256": "c9d36e528e3787321351cae77ac6d42e69516d85568da9bf2c6b60c8b98e9898",
-      "public_sha256": "09c2ddd426c1e7c327621aa0ff75c94e491864942ff9c3163b5a18913a4a787d",
+      "public_sha256": "dd94978f14503f7600e14f056b879a7c6aa499220edd2d4b2bb14f76ab18c314",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -57,7 +57,7 @@
       "path": "workflow_workspace/author_visual_refinement_current/figure_code/layout_refinement.py",
       "stage": "statistical_visualization",
       "original_sha256": "35243395ac3c2497c2c8fc252e89b4efdb8b98df26c71c9f305892d2f36b5186",
-      "public_sha256": "bb79250ce3e4bd6f0924a830798b5ece09e04d6f74503d9df49ecb1dac5e9e4d",
+      "public_sha256": "adb8f6901104c6b3925421852f639bb2254ad9c115b362048aece75151a6a15b",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -67,7 +67,7 @@
       "path": "workflow_workspace/author_visual_refinement_current/figure_code/low_memory_export.py",
       "stage": "statistical_visualization",
       "original_sha256": "afd3d28ebdecdafdc93831b1858e613d9df5fe4d598267659d54a5097485977f",
-      "public_sha256": "8f1a0a28dccd7a84dde779833cec766a63f40c3911362a3b72e4d2dc37d42982",
+      "public_sha256": "6aeb7596c6e75744e9222b63eca91c76263141a72cec7973b79198c443728400",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -77,7 +77,7 @@
       "path": "workflow_workspace/author_visual_refinement_current/figure_code/planning.py",
       "stage": "statistical_visualization",
       "original_sha256": "ab99aa99b15a1b866c3eb6960c2f708c33d510dceb1978bbefb8f4d8099ed511",
-      "public_sha256": "97cd0466e17134c6ff4027e90ad1c37b6ec4f8697d5063549e30ee6a19bab273",
+      "public_sha256": "be594f90ef42a5f45df0f5c8c4ba046dafa4a3e44d433666ea5cdd091e205a35",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -87,7 +87,7 @@
       "path": "workflow_workspace/citywalk996_frame_location_20261107_r1/export_citywalk_box_tracklets_20261110.py",
       "stage": "multimodal_extraction",
       "original_sha256": "742af23f63d2d7a02734e98bf0987dcbe43156cdc892974ba0766cff52cfa533",
-      "public_sha256": "5b8cc10d37d73fe89bca2ccea72bde67af692ba0f4e2b6bfa490790a52c4f677",
+      "public_sha256": "dc54454a05ceb6ec2e7a9ec5a264e5f4ef41b2455a0c319d098c88f2c3d4d242",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -97,7 +97,7 @@
       "path": "workflow_workspace/citywalk996_frame_location_20261107_r1/run_a800_citywalk_depth_small_pilot_20261109.py",
       "stage": "multimodal_extraction",
       "original_sha256": "f62c0c215b570601155e89444fe1a4ee172b7e48de14d958feb365fc6037ba13",
-      "public_sha256": "4eae7a260d271f4fafee5cac343e8ba05833cd87187bbad2a39538588ec611f5",
+      "public_sha256": "01e7825b5321e2894b7a038ba3daf658cf32159ad674436d40cdfc5a863d3521",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -107,7 +107,7 @@
       "path": "workflow_workspace/citywalk996_frame_location_20261107_r1/run_a800_citywalk_native_ade20k_a1.py",
       "stage": "multimodal_extraction",
       "original_sha256": "6ff59b366848dd792c9680307f7ffcbe76d5c284bed65dfad7c5ea2ae6ea580f",
-      "public_sha256": "9f60f94ee4e357083d4f474deb1b156a325c0abab91073b6377920ea8ba94572",
+      "public_sha256": "845212bb7171ad6c225938eed54556b9af2ee3da289574d2e453ac987aa42612",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -117,7 +117,7 @@
       "path": "workflow_workspace/citywalk996_frame_location_20261107_r1/run_cityscapes_frame_features.py",
       "stage": "multimodal_extraction",
       "original_sha256": "358b22cc270d39244550e0b82852ae335217d031d23dac14c2edc03e3e7549b8",
-      "public_sha256": "9222b9faf7ab3a9929ca629446ce55d68bee2599de9c1457e0419a4cd3ed4de6",
+      "public_sha256": "e1c7c62b6feba06cd266b698d683187f479830607fa4557ed1a7aa0e13ac0612",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -127,7 +127,7 @@
       "path": "workflow_workspace/citywalk996_frame_location_20261107_r1/run_citywalk_absa_ten_aspects.py",
       "stage": "multimodal_extraction",
       "original_sha256": "44380963af27201612b42241ffe811354e2511c309203fdfd6df0eb46af7aa9b",
-      "public_sha256": "6489a728727dfd43064d4690325fc9cda437ce60c1ba23f01e055e1eb49810e8",
+      "public_sha256": "39ca0155e7da7f6d09d6149eb1d23c788328b2919ee3dbaba24d58ef9b3afa6f",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -137,7 +137,7 @@
       "path": "workflow_workspace/citywalk996_frame_location_20261107_r1/run_citywalk_dynamic_yolo_q1.py",
       "stage": "multimodal_extraction",
       "original_sha256": "d671bc71531275637c3209684ab1111c3c328e8ad82b6992e40fdef9fec97132",
-      "public_sha256": "46296ab4ca7429b17eadcf4e8b39f23c8cc17a8973cf26b87eb29d61b794a036",
+      "public_sha256": "50bf3d833793b0c6cc7d7bb0c9737874596be190267f31323cac4834a6aedb4d",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -147,7 +147,7 @@
       "path": "workflow_workspace/citywalk996_frame_location_20261107_r1/run_citywalk_panns_audio_q1.py",
       "stage": "multimodal_extraction",
       "original_sha256": "f67ad6f88ce671422086ec2e5e48b092008b775d6ccc0aedcb6ebe451304e2f7",
-      "public_sha256": "21cb65e1bdc809467f431894604e8318865626204a82a251d83309945e88e4ba",
+      "public_sha256": "87d53478db8b5e036be959f855849ee5fb2668270d87ce9d84186b664b3997ca",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -157,7 +157,7 @@
       "path": "workflow_workspace/citywalk_speech_20261020_r1/run_speech.py",
       "stage": "text_and_speech",
       "original_sha256": "ba5e5df2702d380825d58fba59c13cc726f67eb7f34693ccda47a0a1a87e97e2",
-      "public_sha256": "3bdb281bd93edf128a0e9e0f6c3dfd0edd0da7b7e64d244e4e5eb8f176a4ba7e",
+      "public_sha256": "fae55ecd46b2c9171a26989d3ad75e17f310bddeaf06e4b42b1de338f0077e2f",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -167,7 +167,7 @@
       "path": "workflow_workspace/citywalk_speech_valence_20261022_r1/run.py",
       "stage": "text_and_speech",
       "original_sha256": "14e0d3bd98672fa2c5109b8b96181183f23f50e189cd36ec2ad3034c2f7cad5a",
-      "public_sha256": "3872127b96818263f87b7147ddd483529dea6cceb0eb90f2f7c05ebc19bbfe4a",
+      "public_sha256": "f8352f64da13b0a35255c7ff5f00b1aeaff4baf44c258156f48ca1a8e3960aef",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -177,7 +177,7 @@
       "path": "workflow_workspace/core_attribute_valence_20261019_r1/run_core.py",
       "stage": "text_and_speech",
       "original_sha256": "60aac802c5c4118af48a8da64cbc1634b8855ebcd77e7fdaa66dce5f0d3e67f1",
-      "public_sha256": "1a64a220efb3891748612dafbff4224429e5af0511829ff9a44f36c4938ed476",
+      "public_sha256": "66ef863da65ba1153ad5e5e58b19abaf4e8318081c5a6986537beaedd952e823",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -187,7 +187,7 @@
       "path": "workflow_workspace/dimension_recovery_20261126/recover_traffic_2018.py",
       "stage": "measurement",
       "original_sha256": "c96dae39ed209279638ea184456671a47f1ec1959e2d706313aeeff8bce0264c",
-      "public_sha256": "2d934764e8df38ee53d7065c28b8340adccec273e28dc78c383bafb97657e878",
+      "public_sha256": "d0427ff495f05334d01643afaf109bf2a95652b619d31d9540f1e026010c4c15",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -197,7 +197,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/author_revision_20261127/compute_numeric_ig.py",
       "stage": "model_and_analysis",
       "original_sha256": "806afde1ebfd8f187a1031c28811280615c5dcbc500a065e598ec37e776e3f88",
-      "public_sha256": "014346d7aec992eac641a2de3ae192efeaae9fcbc0d7956b5bcc3a8f40ebf8b5",
+      "public_sha256": "905343fa2a22d59b5d1f2261148000c02b9a59a44cc58f1af497c20e3ae730b8",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -207,7 +207,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/author_dec1_bindings.py",
       "stage": "statistical_visualization",
       "original_sha256": "4269ea7e16e43526f167a6a4327ab8e7885f21c47695d89cb0dddd177be7d0e5",
-      "public_sha256": "0d958deee2b344d8aabb9558daf43828745eebbffd19d2af07b6cb618f9d1e86",
+      "public_sha256": "c2cd128569316e10d2813be2eb5ea9951124e2d216c24a525390b10007cacc58",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -217,7 +217,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/author_readthrough_bindings.py",
       "stage": "statistical_visualization",
       "original_sha256": "2b7e735b6e8191df8764d60c72cb6f288209cb52de7105b7e1156d7c4b25cbbb",
-      "public_sha256": "2dea3709c1299a2553a27208494c976fc501eadfccff350eb07399d8443b10fe",
+      "public_sha256": "22dbda6e8ff4ed401ec05b23a5a95aad1024902c7eaff1bd6ea598d6b82a407c",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -227,7 +227,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/build_catalog.py",
       "stage": "statistical_visualization",
       "original_sha256": "1219a0b29c1ed5d7f64394156d2ea17ab6f289c14124c2e2e14201fee269e192",
-      "public_sha256": "106a5908674ca58931f43d1a9c58d04a80eb4a1e7b67f685a5649522d084e5d3",
+      "public_sha256": "6fc58262728c76680ae33fb4b676ce59d9a0b477dbb1b84c92b20de3220b6424",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -237,7 +237,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_annual_diagnostics.py",
       "stage": "statistical_visualization",
       "original_sha256": "01d51489df30b7d79f4e336a99c38203f66aed12d6c323fd6a6466da2a058965",
-      "public_sha256": "73457759e2a5d684bf66e03c302031103e4f8c1c6674ebc2a25d9cacf3e3515c",
+      "public_sha256": "69544fcbd5ad72970a3b1b9b410440863ac14868d2a878c6f8d04a48d337066c",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -247,7 +247,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_benchmark.py",
       "stage": "statistical_visualization",
       "original_sha256": "6c0b9d44443df12a748d05add836756fdbdaccf7a1adfa2b97ae7b1ddb1b855c",
-      "public_sha256": "904a7b73991cf985bbcd630b0a816d851297e63d47a2887678332a0248a66dee",
+      "public_sha256": "5455bde313eb4d56521d062bb8242df0d9db50a3b25493144d9db7e1792a3a3f",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -257,7 +257,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_benchmark_revised.py",
       "stage": "statistical_visualization",
       "original_sha256": "9b176ac0b7a20ee8c99813557ab5291823c68b6b417b50c5dcdecfa16cb3b61b",
-      "public_sha256": "dc09ed63096190fbc10df4dfae673b53ebbe645a36ccb31862902d84305ef09e",
+      "public_sha256": "447084e8954549d9571cc3a9745d1e003caa6c16fb6d1e57a2c59d5f90412232",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -267,7 +267,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_calibration8.py",
       "stage": "statistical_visualization",
       "original_sha256": "e2a85d6732d9092a6681dadffa9e18c1af5eafe9e046f611fb68ef0b8bde8027",
-      "public_sha256": "823ffb61466a09777f805131bb5bdadc8a30cb6cb136d334b94b9919178c4a1e",
+      "public_sha256": "11b47d77cbe1a8a9b6064c558ab264dc652ad65299f8fd909acf27e0a2c92f34",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -277,7 +277,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_community_equity8.py",
       "stage": "statistical_visualization",
       "original_sha256": "fb3266f4d693cb11fa75bf8703a682dd1db4faec566812e724d8adf1101ea1e0",
-      "public_sha256": "c0cc0866e29a750dd25fd0a1e57427dfcfd605c0ca859d34bb921cd19eabc2a9",
+      "public_sha256": "855ead258762e4e21797eb8c97e8b05d7b4b12bc9eac35a55b428827838c07a9",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -287,7 +287,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_configuration8.py",
       "stage": "statistical_visualization",
       "original_sha256": "b9ac92292b0a29b40993a8514c78bd57a9695b4f4497946a024c67b915d58f28",
-      "public_sha256": "0b71ded7bf92750f54ab95a516607b2517a5f39b7bb1a4116cd9c31048b4c982",
+      "public_sha256": "109f9eb794abf3dc5a4c160eb77d319ca7e1d6968a5fd9aa8293869ce68bfd94",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -297,7 +297,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_discrepancy8.py",
       "stage": "statistical_visualization",
       "original_sha256": "cce40cb2bf4086aae6ab7d36708fb760631db9613b65e6b4bd76f6d1e46471c8",
-      "public_sha256": "7767d92544d508b09b994f9ea1cf0bfdbb64db812dc0a9badae585194ee5c85c",
+      "public_sha256": "cf6773ac943e2a44671e294b537a7e9a05dec2f00e2add1a1afd9e6774730874",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -307,7 +307,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_graph_contrasts8.py",
       "stage": "statistical_visualization",
       "original_sha256": "1cd8ffa5a554d0a66188edfeb3d4c42080e3fc106fd2f153a8ef78ebbe979b50",
-      "public_sha256": "5084f5590e33b56682a1abcf821368451c737a2d5f6bd48b4c7fdb5d49bbfd0e",
+      "public_sha256": "e5189b99d55061f85c4fe2e7a4c9a3fe3eb398d9112f9e132240df2ffc2ca3c2",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -317,7 +317,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_graph_curves8.py",
       "stage": "statistical_visualization",
       "original_sha256": "6067102bfee8cd6741be4ec8a93c8bb49c449d78acb6c7b57627333894afc727",
-      "public_sha256": "0a5c73ed3043d8641169dfb6cf1c9b34351046311bc16dd60e1c8e03826253a9",
+      "public_sha256": "8147a9d59b2a79e39da0fc9d83cbc7404a5e531782c25efad0127bcc7380171d",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -327,7 +327,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_graph_spatiotemporal8.py",
       "stage": "statistical_visualization",
       "original_sha256": "665c701e15b9e2d3a04d994acc5bcb601a7a3c9df4d1663580247da73c14d66d",
-      "public_sha256": "6d750d7a55dcb910883cf26943dcfe77edcd3eab016cc106d1368f881da737e3",
+      "public_sha256": "e8c5629cd11c45321f8c6397a84cf6d666f2bc271e90f535862e39cd5aae333e",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -337,7 +337,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_importance_editorial5.py",
       "stage": "statistical_visualization",
       "original_sha256": "d5873190044cfabbdb2c2cd517e8721e3e99f35ccd8c0d1448c3198ae3f7b204",
-      "public_sha256": "62477f215db71d168b64fbed59447e880f553763c3a582e2f1c412160d8f52d6",
+      "public_sha256": "2695fd1239debaf4494cfd6dcfcadbcc9208a6f9e426abe377293257720650ef",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -347,7 +347,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_measurement8.py",
       "stage": "statistical_visualization",
       "original_sha256": "21a76b9fdefb81396e90d6d4400f2f2534078504238355c55ebe1660a2cc884f",
-      "public_sha256": "70fe7c4e9802d6b1282aaf2ccd7ba067504e9ddb3d1e6d37396f31a6f063ef10",
+      "public_sha256": "2d069afd4a845dcb45bcace41bf5d79014120c65f436320676e64c0805b362ab",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -357,7 +357,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_measurement_maps8.py",
       "stage": "statistical_visualization",
       "original_sha256": "2845b78be14448b3dde0bf06587b6a5f46230d6626ab94be7159949c4ec1578c",
-      "public_sha256": "0ff4c4f9f2b9161415b0d5d757fce105543822eb85231d289b97ba8df50adb5b",
+      "public_sha256": "c9fca44b8bcddf90fd08b0e8d9efe223837e5a09f5b8352e3ee38619d87af342",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -367,7 +367,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_numeric_importance_radial.py",
       "stage": "statistical_visualization",
       "original_sha256": "7a83563f17c30971748dd37e6d5bb685b35b5b5478bbc1c6960365e0220de9f1",
-      "public_sha256": "7bb6723a07c10d09c603e980cb0d8e68c73fc6c1f1a73874a30638abd70aa947",
+      "public_sha256": "71d7139f1315b1f3de5777643ac6af2b37abd6227418d95bc9d4c819617f4486",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -377,7 +377,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_planning8.py",
       "stage": "statistical_visualization",
       "original_sha256": "783acbbd9d2fe62f0cfbde2c59d5e6d843cf9605c849387193fb8fc41fbd7fa9",
-      "public_sha256": "f406b4b4c04ee8edb22724d8b4db58992ab468a9a2b59a1391c4f442bac10681",
+      "public_sha256": "43ce014875e95a8328cae6fb704700989091174275cff327f0a5467eba889ec9",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -387,7 +387,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_planning_atlas_revised.py",
       "stage": "statistical_visualization",
       "original_sha256": "93a8cab2c2731e218a07334edb567705faa08e503ee8a4b3102507874585e8ed",
-      "public_sha256": "b2ae296a4b3d26019c22d01f988caacce5a0c208fe9a8d5500dc1588935d00fe",
+      "public_sha256": "5ad8fe119ea6d8e51e0ea72b401dc071ff345c044fde16aed7222816a50799d4",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -397,7 +397,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_planning_revised.py",
       "stage": "statistical_visualization",
       "original_sha256": "1c82f8b7d33b7f87b62cd8530e5eb4a78540c0452e4d9aca563a6706cbb02861",
-      "public_sha256": "366bc5681dfa8e8ffc6313b24eadb2a4881c87f2c3ada3277b3f5eb688399f56",
+      "public_sha256": "511bb0ef57c9849ae61bf1d6d87f907d972b32d2df4089afd4dafc4dc3f9dd82",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -407,7 +407,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_planning_supplement8.py",
       "stage": "statistical_visualization",
       "original_sha256": "52f63cc570b08d09db34d898dec5d0690ef03094e4e7b984f72711d49e3e677a",
-      "public_sha256": "0b9656a7f581dc78f3ba7ded2cd0e94cf7ad7dcf59b822a81cdc257fc35dfd29",
+      "public_sha256": "e8fd05cfc1d9851dcceb26e58405af19e006e9fee0d03e1ff0f07e81dae87d9e",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -417,7 +417,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_prediction_atlases8.py",
       "stage": "statistical_visualization",
       "original_sha256": "969380e02fb7db4ccf4fc37cafb2cb46e6614f1b146fc7d395a65ba72cd79fc6",
-      "public_sha256": "e466821dcd933a9303db2eb9679d8f72366c3ecd53e01c0df8fece5230a0f643",
+      "public_sha256": "543a8700b2fed2327c8291dd5c52369e6dd7032a4b1d39886c8e82dfb525a297",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -427,7 +427,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_prediction_atlases_revised.py",
       "stage": "statistical_visualization",
       "original_sha256": "e336fe9b85ba4524fbe142b7515dc8a1128abe6b46b70178f2a787529be0435a",
-      "public_sha256": "163dfc844a59960c7b69e55d0eee394d9d60c138189f179d75917f1f50b5507e",
+      "public_sha256": "c8ba5d543a0d0d87e4bc25370b33287c2d99cf393f561f4123228785d4358bb8",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -437,7 +437,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_rank_scenarios8.py",
       "stage": "statistical_visualization",
       "original_sha256": "2384baf8c418fc2655fbe3d24af3b3df5b7683455aa58c16072a1ce28dca439e",
-      "public_sha256": "155d8adc172988e92a5213d16c939ffd1cd8d9b4d83c43ad05f9ed6cc6723ce9",
+      "public_sha256": "e72e646f0fcc1c2bfe272e22a3e95ca0ff47d03972885b3aac28e340cafe5a70",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -447,7 +447,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_residual8.py",
       "stage": "statistical_visualization",
       "original_sha256": "62d25d1355b254701fc2c71a26c0e97064c01101281a6c3bf00f24fedf71f84d",
-      "public_sha256": "cbef29bf2455247425513005423cade3b22edbbdf5fb277fafe6965ad79748a3",
+      "public_sha256": "8f6b72ecda0c9c821d2483a9d911209c543fe8f3e80e762f8d48bac8634a5283",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -457,7 +457,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_spatial_aligned.py",
       "stage": "statistical_visualization",
       "original_sha256": "9371d26618cf642aa2ab9b62d0b4ce93e5e85ad72dc6dd28de309dd5568320da",
-      "public_sha256": "5f251df530f5b9a794dc0cf1e3705f59e5c71ff90eff0259ccfde9df21ad1af1",
+      "public_sha256": "99117b7ea8263363bff8a0253b4cb47d2adfa3215ff8671bda67bd80d454be7c",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -467,7 +467,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_spatial_interpretation8.py",
       "stage": "statistical_visualization",
       "original_sha256": "175848b5bc1a3c83b740552225eddc8704d704ac111525b44eae5612dea0c6bd",
-      "public_sha256": "80f31cc3e824fae8a904857556012c466c590a8b2d6a6b61a7f250d1e8e9e4c6",
+      "public_sha256": "dae8d1fd52c332ec466430d9537d2ff489661429143f3a233c87212411a49351",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -477,7 +477,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/draw_spatial_interpretation_revised.py",
       "stage": "statistical_visualization",
       "original_sha256": "9fac2e5c7e61b61bef80dc32675aa4cb6899ef0cf4a9e9d36baf34fd4401ec25",
-      "public_sha256": "6549f38994bd5f1f0004559cc1121efcdf26c55990bd840241b4188efa919b87",
+      "public_sha256": "6bce6ca75b272ce128f7016abcb7b18b6b5b085586766effcae3a9377ef3efa0",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -487,7 +487,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/editorial_common.py",
       "stage": "statistical_visualization",
       "original_sha256": "ef1d68b49ff045bd94f0a7cc652ef9416fc0ec41705a62ae7a3689718feec41a",
-      "public_sha256": "311b16b51ab4bd71a49073fc89fef7b9214c217cc4ebdcd17cf920983d2d4b5d",
+      "public_sha256": "19e76f52bf5b1d85cd7900d08b1c4e20977a7918d45edb7dce1c6e16467d8f1f",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -497,7 +497,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/layout_refinement.py",
       "stage": "statistical_visualization",
       "original_sha256": "bef00e7481829b012ccf8f106a6fd1855cd0be011e81fface8d510fa8e8148ee",
-      "public_sha256": "cc59a6ce0a4acdc9eb2140e2ed2482a5f16040513cb967c0c64304a916c76b35",
+      "public_sha256": "10f495763299cff39a8821a585ef854a4c029a63942030c2fd9d7b4367da3d73",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -507,7 +507,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/legacy_adapter.py",
       "stage": "statistical_visualization",
       "original_sha256": "84b0267b953525e8d0c658a0387002c6d2917247237005aa9fedcda1f276a9a4",
-      "public_sha256": "d174e68ddd1023850d3628ea012609037e97e6e5d20ead82eb78695ec253e250",
+      "public_sha256": "03f359fd665927da53f11af2fc1ae3eb8f809f08e4dc58d68d23f770b4370cdc",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -517,7 +517,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/map_norms.py",
       "stage": "statistical_visualization",
       "original_sha256": "ae648b2c1a7f83acb468a88da935f695d65db6b99a0e14bb3181560e03bef13a",
-      "public_sha256": "d157c00fbefa4f55e3514959beaac276172acd23631773ce1b06ed1bcef58c87",
+      "public_sha256": "eae673a868af0d15da5cdf4398d91785de22bcc6b4a5030ab4e422102e848350",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -527,7 +527,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/prepare_benchmark_sources.py",
       "stage": "statistical_visualization",
       "original_sha256": "d35bccf6b6d82fea35b69ac0643e411a7ad2adc28e5d819cf6ea26545a6b707e",
-      "public_sha256": "b861a63777a761bd33ed247b8174b564f043d2bb8b39ddcfd825f36987bf381f",
+      "public_sha256": "aa795bdac26199e7744e6d1da648a36efd66b56313b935c565191716a3040cf3",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -537,7 +537,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/prepare_measurement_data.py",
       "stage": "statistical_visualization",
       "original_sha256": "57c0459f7c2f53631269e762cfd7deed0b9a43c854f8e56d3d4df12f48a684bc",
-      "public_sha256": "242ec3de491f3e4a2c21031767768fb178dbf51d05cd21c484a25906ab2b57a9",
+      "public_sha256": "716794d845e9a114fc79608291f09b273683eeb51cfde70257a5d195fbbd2368",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -547,7 +547,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/prepare_plot_ports.py",
       "stage": "statistical_visualization",
       "original_sha256": "c64aeb3efc0e05fb206dc83f012c52ccfeca55a8acaab20c5ccf0c1fa0473539",
-      "public_sha256": "3285fcad22829158ec1f3a9293e546fdca522692e2dd59f9917b2a7ebb5f4d82",
+      "public_sha256": "f33edf3df0d893f093c12346a6693d954794c219c1dd6750f3445ab1fc646e1d",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -557,7 +557,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/prepare_postprocess_ports.py",
       "stage": "statistical_visualization",
       "original_sha256": "878e8e6a67d33ed87bc944e1a72e639dcd3dd2e54162b96ac6ab0320dc45a3a6",
-      "public_sha256": "c51601786a7c1e06c3710c5f7775030688a83cb4306079b5224794fd53739143",
+      "public_sha256": "63f456c5089e3108ecdd6577b2be5e8fc8771c335081f99fee27854f04881a4e",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -567,7 +567,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/render_author_revision.py",
       "stage": "statistical_visualization",
       "original_sha256": "a562793ae83826e82ef6b1a9e862d4943243a4100285b3ff713a9a9ec3043cbf",
-      "public_sha256": "0fa66bd6172c7377e20861ff3d8b8e6b3e7562cfc6e65cb04132aa507f237444",
+      "public_sha256": "19d3d396eac631fe3373fec509d0409bf658ec191e9a5a25823b1c9300995de0",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -577,7 +577,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/render_independent.py",
       "stage": "statistical_visualization",
       "original_sha256": "931899396148cd7f8fbf0c2ffd76f5b5a1a30625e820b51f643057d31594ec8e",
-      "public_sha256": "343507dbcc4a37871a2377f8d11064b7bd7a228d4806e98f1306056e88083a45",
+      "public_sha256": "748ed683e84cba9e428a367a1552c87eb288c0c99a227fbabb5e966f86e51e94",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -587,7 +587,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/figure_revision/run_remaining_plates.py",
       "stage": "statistical_visualization",
       "original_sha256": "97dca372059dc20d3669246684433c0f010f9a5b2f7c64936892baf785d97239",
-      "public_sha256": "3633cc6ebc719c2b945f397a231ab6246b1a7c3454f3fe516128f07f20fad342",
+      "public_sha256": "674c8e8ff400af152891b2377c80ea72fa76ca7af9bc64dc77f85a3ed886a5f2",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -597,7 +597,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/postprocess/infer8.py",
       "stage": "model_and_analysis",
       "original_sha256": "47abc20106bc6e2acc8c33f76560a455f064dce0a365e74a4d5ad6e795aab5da",
-      "public_sha256": "77e2eba1cfdf9e06b16ff63d6929edc06faf0c229c19e8e469d73716e06c271c",
+      "public_sha256": "eefdf65d88220cc3179bbc1ba788fea63e636195407b638c739eaf75a8f0c765",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -607,7 +607,7 @@
       "path": "workflow_workspace/environment8_recovered_20261126/prepare_inputs.py",
       "stage": "measurement",
       "original_sha256": "5a0a6a70dda73e98fb3d454112d8bcf532aa359fea4d97ba88bbbdd4007853d6",
-      "public_sha256": "056f67a83a3329f30d633243c3af235250dac8a756f200bbc9b9870559e88dd9",
+      "public_sha256": "91c2781a66411b03443c4be6ef80c660f2b60bde6e92736cacb6473610ba95c0",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -617,7 +617,7 @@
       "path": "workflow_workspace/geo_reclassified_osd_same_year_20261118_r1/nonlinear_refinement/worker.py",
       "stage": "model_and_analysis",
       "original_sha256": "9283a42c79e8eb6b04e96fe8e4ce53e69627a5a355711685fe4b443604e3bf87",
-      "public_sha256": "faa709580eea644fe76160ce7233f301f034abccdfc78cf92a6f8b834f0bfb35",
+      "public_sha256": "0bfdc906dd2fd28dbdf33cca1388daeba48a5b9611748b42be8cc8ea8788106b",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -627,7 +627,7 @@
       "path": "workflow_workspace/geo_reclassified_osd_same_year_20261118_r1/prepare_same_year.py",
       "stage": "measurement",
       "original_sha256": "7c8af6b93e9be7036d980ec0a9d3697e86c549160b8cf8b0469a8e9d66537767",
-      "public_sha256": "6505e8a2ec63c26202f1f78970c5d322bbff6efe20d1c289593474abec0e8efb",
+      "public_sha256": "87aaff18c6e83e6a54699b991a3742f74c375464efb0f269fa48ae121fb14611",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -637,7 +637,7 @@
       "path": "workflow_workspace/geo_reclassified_osd_same_year_20261118_r1/ridge_anchor_refinement/run_cuda.py",
       "stage": "model_and_analysis",
       "original_sha256": "93727299802ee54066a3d4d889b8d58f4abe28ead9619c9bad40759d5bb6da8c",
-      "public_sha256": "a6806c89f059f4bdf429ce65c8e9a42c58e7e3607e61d717541ec0c2a15f257a",
+      "public_sha256": "4d91ede9a28901da3592d0cd733033c528b67b08809b166d75919f789babcdb3",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -647,7 +647,7 @@
       "path": "workflow_workspace/gnnwr_series_benchmark_20261121/author_cuda_pilot.py",
       "stage": "model_and_analysis",
       "original_sha256": "4e434450f3cbbee283239eeafefffcea303953868e37a187a76dac5ea61c9b2a",
-      "public_sha256": "fc6f3455113b74cc2b205805c5723a8123f8a1791085a31a2b7fd443b2f92c48",
+      "public_sha256": "ca287e779ecb169289b797b0c26cb59bdfe1ab9217761079e790e9a0772d72b1",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -657,7 +657,7 @@
       "path": "workflow_workspace/gnnwr_series_benchmark_20261121/kernel_reference_operator.py",
       "stage": "measurement",
       "original_sha256": "e1fa722f928cc48f1d1288decec50facafe6fcab0f1aa470349b60af59f59438",
-      "public_sha256": "45cf8833666ca9046e9f156880ea33901a55d3b2efaedf247952e29cdbf34379",
+      "public_sha256": "3ee8da3a4eb3d73d331c723e2c23f6b5be1ca6049e2938655570fed765bba61b",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -667,7 +667,7 @@
       "path": "workflow_workspace/gnnwr_series_benchmark_20261121/plot_completed_series.py",
       "stage": "model_and_analysis",
       "original_sha256": "f1ce353df92d616aee2683f22bf5d6d4407d481731f233faadb4358d3f5e0bb1",
-      "public_sha256": "27bc7457f06dfd90a2e63ac49decd272485e0d584b9efd71241bd4efa77a3521",
+      "public_sha256": "6db7a1b35935180ed564fedf64bf7deb514d123f2820ee653a938fe8ab191149",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -677,7 +677,7 @@
       "path": "workflow_workspace/gnnwr_series_benchmark_20261121/prepare_known_truth_simulation.py",
       "stage": "measurement",
       "original_sha256": "445fdec1971a77dd6c80d96d65a40b2b0c80dac0aabad3af7f917bd5f33b6b54",
-      "public_sha256": "e5aa0f9ff24068b9cd67dfd886c43f08b2ded77bdbee70e1a8f2a8e6c9b8f463",
+      "public_sha256": "854fb27d35cf721c064349a4346751287ec3795bdea44bc8d74b5534a22a42f9",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -687,7 +687,7 @@
       "path": "workflow_workspace/gnnwr_series_benchmark_20261121/run_kernel_reference_series.py",
       "stage": "measurement",
       "original_sha256": "27f388d60ae4e61476bb75c4f39ee1134a0ca7b286ac5885d966c3b28aafd3f4",
-      "public_sha256": "9289aa1e99a6db3462c5a0f9e487f2437ec6b4070ee691ba21858ae545c16504",
+      "public_sha256": "317f15e015cd996e0434f69b1f7fcee39bc6ab9299f7eb4ea656492eb2097cb7",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -697,7 +697,7 @@
       "path": "workflow_workspace/gnnwr_series_benchmark_20261121/run_matched_series.py",
       "stage": "model_and_analysis",
       "original_sha256": "36efee0d8b76621defad0d2ad215994c061b9bd5fb99b8b87b2012534f0fdd98",
-      "public_sha256": "b07e6307f06cd7f1a3cead080545dbdf8321bd73f32fe6be95445147c27ad88f",
+      "public_sha256": "32a11dcc4f69e5169bcb7148afff4541c256c5bb9a706747ed31ebd3223ca1d8",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -707,7 +707,7 @@
       "path": "workflow_workspace/gnnwr_series_benchmark_20261121/run_recovered_core_series.py",
       "stage": "model_and_analysis",
       "original_sha256": "62572663941fcc28c0c7d3d8032ac359ca5524267718f315232e0c6bc75c1c95",
-      "public_sha256": "69204d20f1fbf5d7f35fa13fed33069c31649145fe0764819be03786b095d2c2",
+      "public_sha256": "05f12f2c956838d35afc724767648e69669ec5904cdb097dc6cad5e3bd8f8e43",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -717,7 +717,7 @@
       "path": "workflow_workspace/gnnwr_series_benchmark_20261121/run_stable_registered_series.py",
       "stage": "model_and_analysis",
       "original_sha256": "1f901540d1d0831c9a05beae171ed450fef656e80b91b1edf24caf1f93b31179",
-      "public_sha256": "1db836907e92ead2931602fca693327e53911cf181fb0306562e3d6e61be6cc7",
+      "public_sha256": "f046ee6d11be5de08f3b30f30d67b2e1063a3d2f0668df8a5ff62ca7a27768b3",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -727,7 +727,7 @@
       "path": "workflow_workspace/gnnwr_series_benchmark_20261121/score_completed_series.py",
       "stage": "model_and_analysis",
       "original_sha256": "c7d6f397da5099410670cfa5acdb0bc2d6881b89e7ce4879bcce1a1089b693a6",
-      "public_sha256": "ac677f8a9bf069174bfe0c3f22058c64f88c39adcc51258207351011a4ef2118",
+      "public_sha256": "0be566ccf558846d7b7092d4c2b8d0c0657e632b36f06a8b65da59b2f70ff87b",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -737,7 +737,7 @@
       "path": "workflow_workspace/gnnwr_series_benchmark_20261121/verify_checkpoint_replay.py",
       "stage": "model_and_analysis",
       "original_sha256": "6c027ac14dbe39902d6f0d742d9fc700d919369f04e2b6e20032eb9593555314",
-      "public_sha256": "6d121d1fa3936b43635a53364db681345578a74d99081b21f5b72568296f8da4",
+      "public_sha256": "c128c0ef5649436e36ea5ae881b75d32b48e4d9b01e3b68875aace38f0023b0e",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -747,7 +747,7 @@
       "path": "workflow_workspace/google_longtext_20261022_r1/run.py",
       "stage": "text_and_speech",
       "original_sha256": "24de7830879f8c99545a30acdcd428ee2538be9dd970b9607e792750ccf78f64",
-      "public_sha256": "e416882931d09f3d2408f5ca77f1dff1540c79934d7dc8a6c9394f1c2943b47e",
+      "public_sha256": "e8fd6a2760f62afcd09ff41985d4f27c9ae6c11635736dee19fea0cba16bf0dc",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -757,7 +757,7 @@
       "path": "workflow_workspace/journal_quality_revision_20261124/environment_extension/prepare_objective_recovery_candidates_20261125.py",
       "stage": "measurement",
       "original_sha256": "b9b8f2dbb516d720f0e8d5ed1e8a687156b258f7f5689236d56cbd8e5cfb7a45",
-      "public_sha256": "fc3b2abeaf86dba6e148d80a21507219ac75c24ae27beab734008869a63572ec",
+      "public_sha256": "81d0d6c463ce306e50552c30f92fec0573b8778d7ba88e40e72d5e1d9a47c334",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -767,7 +767,7 @@
       "path": "workflow_workspace/measurement_full_coverage_20261121/build_six_core_candidate.py",
       "stage": "measurement",
       "original_sha256": "ed607b613d6a5973ab7bafeaed00192fd4d00856ed100eb18162da48e1a7eea0",
-      "public_sha256": "f375e1c84512e1610d79db8a6a7e48bb6eca5249d4fe53528c15ab0736fba3c1",
+      "public_sha256": "58798f67be9cebb75e019c717743ea775762452dad03430b4bb5b1151ef06533",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -777,7 +777,7 @@
       "path": "workflow_workspace/measurement_full_coverage_20261121/recover_source_group_measurements.py",
       "stage": "measurement",
       "original_sha256": "35c59eb6b24fafc79f59a5fc670607410ab43cf39a059df8b64be330a57e0541",
-      "public_sha256": "3685c7a432902ba45caa1160bd1e2e83a13e48e0ee6f50e593fbe30c0ffaacc9",
+      "public_sha256": "44c84464b6eb29684e8be91e9245346d917336f5f70d6afd660c89d42796e28c",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -787,7 +787,7 @@
       "path": "workflow_workspace/planning_extension_20261206/prepare_extension.py",
       "stage": "model_and_analysis",
       "original_sha256": "eacb0f9974249cce3381262a99faa53e02a5729c88079cebfe3a2d29456d5cf3",
-      "public_sha256": "0fa8f1312c97d0c5fa551b8ce8669402993074f6d27e15eb6f2e62a2ac53ea76",
+      "public_sha256": "8cca96d9d7e7bd489932069ebb9623958288d63d5a6155ec530d08942fd19291",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -797,7 +797,7 @@
       "path": "workflow_workspace/planning_extension_20261206/zero_intensity_correction/primary/run_corrected.py",
       "stage": "planning_and_diagnostics",
       "original_sha256": "1fbff370726d7668a4cec740041929dd7a405f58310fd7f0a19d38115dc5fd3f",
-      "public_sha256": "c7a9f193f99e71929486008e00d56259599ccaf96bc2b683827d38a3b495d514",
+      "public_sha256": "1693f087678387f0a507fe044d9988e81f9f65f4f767f7675105e1a638c8e5dc",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -807,7 +807,7 @@
       "path": "workflow_workspace/reproducibility_20261020_r1/deterministic_inference.py",
       "stage": "text_and_speech",
       "original_sha256": "1ab3dc30b60e199e1a858cd7246eb8221c15e5d0a3be146a5e569f148015ae7b",
-      "public_sha256": "109f5830380eebf41055ca6f832291e57774359cab3ad6f1dc338d02c52ab1a7",
+      "public_sha256": "d287d5dd720dcb2d41a451925716e86d34636694a4e336f2307f4a8bf51b9ed2",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -817,7 +817,7 @@
       "path": "workflow_workspace/social_fulltext_valence_20261022_r1/run.py",
       "stage": "text_and_speech",
       "original_sha256": "7f8f454536e7e6af86944f8a48d2d669848a070d5d0d47fcf3790366fe02a292",
-      "public_sha256": "7261cbee008264aeb3b3bdff003766584baa42fc37895c4e8e567ba3295d05b3",
+      "public_sha256": "832b3400eba5ccb5a03645d6e2450151f1dff6840f8eebca1854d7450e498b19",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -827,7 +827,7 @@
       "path": "workflow_workspace/subjective_ten_aspects_20261020_r1/run_measurement.py",
       "stage": "text_and_speech",
       "original_sha256": "f8cf2e77e26418f6af00723e8527b43d6b7fad101ee9ba8191042fb4076d2ef3",
-      "public_sha256": "36aa40fc1e9db86bc8d9faab7c0d383cdafd3dc623426637ba5d2b1281f220b2",
+      "public_sha256": "c87d6668961712df823567e89042597add55163302b3d3931ca98870a24e606a",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -837,7 +837,7 @@
       "path": "workflow_workspace/valence_targeted_20261019_r1/run_targeted.py",
       "stage": "text_and_speech",
       "original_sha256": "4917ce484544829a00ae71a8c89b45953721061d393b569697615d7cdb2c5481",
-      "public_sha256": "2305e22043507af2c01e5266400b6abca03cd96825f27c4daab99b5876f465dc",
+      "public_sha256": "543c6cb4097bf8ef15dc870bbcaa566e17bcddf3613aa9ef69b4d85cc4a25fab",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -847,7 +847,7 @@
       "path": "workflow_workspace/valence_trial_20261018_r1/run_context_extension.py",
       "stage": "measurement_development",
       "original_sha256": "f64c48b83a1f366ffc229c4e1352b94ed7054e08a0233d1bf9c11fda554f302e",
-      "public_sha256": "1dd8bf941585bd58b450a4f6e1ecfa441ae112d6e3608bad10f44fbeac0c8c2a",
+      "public_sha256": "0c1646efb50f1496abf1e898fbb764d9b96d07516e97caeda406d821e13a7224",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -857,7 +857,7 @@
       "path": "workflow_workspace/valence_trial_20261018_r1/run_nli_trial.py",
       "stage": "measurement_development",
       "original_sha256": "e1e67ec0a6c3664cc93724e88314e7d57c34a9144793e091478b393f58e6b9c6",
-      "public_sha256": "93e045da3d90156afee4ccf2f444b57d15d7fb29c9b36c112092bf37b1683aca",
+      "public_sha256": "2921dc3cae2d6b58225f338296ebff8dbb10022e793d7ab1b9bdfec719b8e37b",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -867,7 +867,7 @@
       "path": "workflow_workspace/valence_trial_20261018_r1/run_segformer_crosscheck.py",
       "stage": "measurement_development",
       "original_sha256": "424bb9a95d6c6e37d31224fddda63315d594a8a39b3ed29b807d26bc826bf193",
-      "public_sha256": "0fea50b008cc43b75a98bb1f6e16b9ce8bc2980e65325fbebdfffdcc68c17ecd",
+      "public_sha256": "46da107a04ea7d487e01cc2c2b759cfc30a2bce42d150c524fb7e6435078497b",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -877,7 +877,7 @@
       "path": "workflow_workspace/valence_trial_20261018_r1/run_trial_models.py",
       "stage": "measurement_development",
       "original_sha256": "f0d52ac6b6764b17261fa25c3d3b827e05e8f7a456498635175573718691d572",
-      "public_sha256": "2cc5944b07b5af402680d701940671e68955e0c611c996b722de310f24e31761",
+      "public_sha256": "5e073774dc6bdf3aaf1aa5a8ecf3b4bf1ed3ddfd3e1b64b61539a5b6b11e5adc",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -887,7 +887,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/aggregate_explanations.py",
       "stage": "model_and_analysis",
       "original_sha256": "230f96d42038192496be0729d713a8ce19878f07560e92505b8e97f2bc857808",
-      "public_sha256": "c70aa8bf20c76400562399ccbcb62801f0a699257b64b88ba353989d66e98115",
+      "public_sha256": "ae8b24263f293d506f57ca9ca53aca7a764438071ad15419043d5474d1fd772e",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -897,7 +897,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/aggregate_global_explanations.py",
       "stage": "model_and_analysis",
       "original_sha256": "00601ef51df71c84262603a44f67da1ee57ced83aa84138e5953ff32565c66e4",
-      "public_sha256": "367817c64ab202dee9951fc61e24ac0b3a45d390d928c1ee3b840b3e9de19898",
+      "public_sha256": "4e87e0dcc48adf2044610a9093d92d201d7b4dd4ccebebc82a30a0c583e36e23",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -907,7 +907,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/aggregate_planning7.py",
       "stage": "model_and_analysis",
       "original_sha256": "767593d324cd9dabbe462b131e8ea57056e9e18bed3d75ce312adc87ae96cb5b",
-      "public_sha256": "9ecf71fffa0191de102783f9c039651dc6c7224561dc056aa2a08f93987e0f48",
+      "public_sha256": "b368cc8d1d7944e492515dec4a2773d3e2953b1b090e9671062a40e967ae0eea",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -917,7 +917,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_annual_diagnostics_video8.py",
       "stage": "statistical_visualization",
       "original_sha256": "01d51489df30b7d79f4e336a99c38203f66aed12d6c323fd6a6466da2a058965",
-      "public_sha256": "73457759e2a5d684bf66e03c302031103e4f8c1c6674ebc2a25d9cacf3e3515c",
+      "public_sha256": "69544fcbd5ad72970a3b1b9b410440863ac14868d2a878c6f8d04a48d337066c",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -927,7 +927,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_benchmark_video8.py",
       "stage": "statistical_visualization",
       "original_sha256": "9b176ac0b7a20ee8c99813557ab5291823c68b6b417b50c5dcdecfa16cb3b61b",
-      "public_sha256": "dc09ed63096190fbc10df4dfae673b53ebbe645a36ccb31862902d84305ef09e",
+      "public_sha256": "447084e8954549d9571cc3a9745d1e003caa6c16fb6d1e57a2c59d5f90412232",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -937,7 +937,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_calibration8.py",
       "stage": "statistical_visualization",
       "original_sha256": "a17ff82bb45dc0b56be4a3431da67889aeef81b4f34daf33136ed73a651b8e81",
-      "public_sha256": "7c3ddddd73d3cb33d25708d8d0f37e944925270fdfd275682c1cb7cb09ac9e31",
+      "public_sha256": "c0f4e4e0dda5f082d310b9d6886b8b55731bd6907bccb7d490da9ab344bce668",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -947,7 +947,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_coefficients_video8.py",
       "stage": "statistical_visualization",
       "original_sha256": "236fc5b604d8b8b229cd2d9109d6963e26cfcf1e8200ce97b9961e09b05ad8fd",
-      "public_sha256": "d10708db71acc90419f1d75b10a993d58c30a63fe4eacff0d1ffed97de30d5d2",
+      "public_sha256": "a2203708afb4e2ae391e06656e9bfda1220f59fca4201bb77714c079a72ebbe1",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -957,7 +957,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_community_video8.py",
       "stage": "statistical_visualization",
       "original_sha256": "a9cc96b0f7871df7e67f03b028da0f2227102e0d0823cd13334077cf7325ed32",
-      "public_sha256": "a3a72892b2643b85d269cf436909a1172680848f605787dc41e53d75a1d73e83",
+      "public_sha256": "b231511a30ab635f655dfa650e9c9236762899a4d774e09f533927241549d27d",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -967,7 +967,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_configuration8.py",
       "stage": "statistical_visualization",
       "original_sha256": "b9ac92292b0a29b40993a8514c78bd57a9695b4f4497946a024c67b915d58f28",
-      "public_sha256": "0b71ded7bf92750f54ab95a516607b2517a5f39b7bb1a4116cd9c31048b4c982",
+      "public_sha256": "109f9eb794abf3dc5a4c160eb77d319ca7e1d6968a5fd9aa8293869ce68bfd94",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -977,7 +977,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_fig3_video8.py",
       "stage": "statistical_visualization",
       "original_sha256": "2a16d4d242ab7b09084f467295ae2c17a79d436b1e89275e9f64d2c3a3b69f98",
-      "public_sha256": "e38c03fcd9aaa909c4ce7f3deae8e6ce4b2f4dfa42f6194027c18f6fd2b0653e",
+      "public_sha256": "62e31ddb8545d624ff4b0790f897789ab5d94801d146c6a1dd4f053170d9336b",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -987,7 +987,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_fig4_video8.py",
       "stage": "statistical_visualization",
       "original_sha256": "8f396c646f23cc8bf2f5ceb81fb40d977379996255b1b1a1065a7d4dba170f86",
-      "public_sha256": "58b5683da85a0f9b90663212e662e61af064f3239ea252e2c61c99e8f55539d4",
+      "public_sha256": "64eef7acfeabd9912977f71332ebabd77290de00a3ca987f62ca74d49a611392",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -997,7 +997,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_graph_contrasts8.py",
       "stage": "statistical_visualization",
       "original_sha256": "1cd8ffa5a554d0a66188edfeb3d4c42080e3fc106fd2f153a8ef78ebbe979b50",
-      "public_sha256": "5084f5590e33b56682a1abcf821368451c737a2d5f6bd48b4c7fdb5d49bbfd0e",
+      "public_sha256": "e5189b99d55061f85c4fe2e7a4c9a3fe3eb398d9112f9e132240df2ffc2ca3c2",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1007,7 +1007,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_graph_curves8.py",
       "stage": "statistical_visualization",
       "original_sha256": "6067102bfee8cd6741be4ec8a93c8bb49c449d78acb6c7b57627333894afc727",
-      "public_sha256": "0a5c73ed3043d8641169dfb6cf1c9b34351046311bc16dd60e1c8e03826253a9",
+      "public_sha256": "8147a9d59b2a79e39da0fc9d83cbc7404a5e531782c25efad0127bcc7380171d",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1017,7 +1017,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_graph_spatiotemporal8.py",
       "stage": "statistical_visualization",
       "original_sha256": "665c701e15b9e2d3a04d994acc5bcb601a7a3c9df4d1663580247da73c14d66d",
-      "public_sha256": "6d750d7a55dcb910883cf26943dcfe77edcd3eab016cc106d1368f881da737e3",
+      "public_sha256": "e8c5629cd11c45321f8c6397a84cf6d666f2bc271e90f535862e39cd5aae333e",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1027,7 +1027,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_planning_supplement8.py",
       "stage": "statistical_visualization",
       "original_sha256": "52f63cc570b08d09db34d898dec5d0690ef03094e4e7b984f72711d49e3e677a",
-      "public_sha256": "0b9656a7f581dc78f3ba7ded2cd0e94cf7ad7dcf59b822a81cdc257fc35dfd29",
+      "public_sha256": "e8fd05cfc1d9851dcceb26e58405af19e006e9fee0d03e1ff0f07e81dae87d9e",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1037,7 +1037,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_planning_video8_adapted.py",
       "stage": "statistical_visualization",
       "original_sha256": "bceea5ddfcae71708093d31bb9ec6639a3e82ebd87203aa6536df1559856a7ea",
-      "public_sha256": "118c2f200071ed8434793a22321e7c61e71359a7e0256d8acf6aab5329824ead",
+      "public_sha256": "0f808bdbd7e22425e1c293a7b452971b99ce8b2a6e79e71b2312d885ae77fe00",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1047,7 +1047,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_rank_scenarios8.py",
       "stage": "statistical_visualization",
       "original_sha256": "2384baf8c418fc2655fbe3d24af3b3df5b7683455aa58c16072a1ce28dca439e",
-      "public_sha256": "155d8adc172988e92a5213d16c939ffd1cd8d9b4d83c43ad05f9ed6cc6723ce9",
+      "public_sha256": "e72e646f0fcc1c2bfe272e22a3e95ca0ff47d03972885b3aac28e340cafe5a70",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1057,7 +1057,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_si10_video8.py",
       "stage": "statistical_visualization",
       "original_sha256": "0db141a3aa7da8a002f769f387085c13f3ac79a3f52c7c705f6a6414cc78a7d1",
-      "public_sha256": "e0eadea6559743cc9dbc0aa59f2885c7cdaa468cc6647206940312d15a2b3503",
+      "public_sha256": "1677882f10ea3b2ee7dda973756508ae9d6dbe08219b67b24021f5c62fa9e9ec",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1067,7 +1067,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_si18_video8.py",
       "stage": "statistical_visualization",
       "original_sha256": "005b126efc44a37d485e7962cad2c0a37ab0bc6e8cd3f27480fab779ef0d2261",
-      "public_sha256": "42909c134a0efc5f591068d4f1689e39e593236e5cfe62ee6108088668fb1dfd",
+      "public_sha256": "38489513fdd69c1c267a51b943601df77875b43a6822578196b3720777b83c30",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1077,7 +1077,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_si20_video8.py",
       "stage": "statistical_visualization",
       "original_sha256": "44ddeef8845f72d21621d4900b0e517ef1c42801cd3c42f8af2b1784afb7c435",
-      "public_sha256": "a2fe76b11bce911e773081570edcc4619ff5989b365269944b3264c4d186306e",
+      "public_sha256": "6a3e779cf16753bdb82ca8c5c9e5c83ab0b3c12880f4a02265ce94f16447e432",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1087,7 +1087,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/draw_si21_video8.py",
       "stage": "statistical_visualization",
       "original_sha256": "6e3fe8c14b5cf23b868bd1d9db7aefd5e25afdd0bd188eca1fcf3c294450d243",
-      "public_sha256": "59d83309f85183619366bd857b4052e79d42d3975d4a9f99610de63b2df3859e",
+      "public_sha256": "7f2d9b537d5f42d1f4b74dde46748b4d6f0eec62ccb24206b28f52204b08ab7e",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1097,7 +1097,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/editorial_common.py",
       "stage": "statistical_visualization",
       "original_sha256": "58323262c755d524f71408bff1e30b77b79a3838d8a24c4e38606daefe33e411",
-      "public_sha256": "8e61c04d4cadc45e23c71614bd703f06acf461e0ce72161ac32f4ca36141e9dc",
+      "public_sha256": "d7ca3afa4c7637a00deadebb0fe836bb1355b1076abbebed3061674fbe3a1799",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1107,7 +1107,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/figure3_layout_refinement.py",
       "stage": "statistical_visualization",
       "original_sha256": "65961dfc634ee65b4cca8f5a0977bab27f8eb0f6093d0fc622f33b9c18b62da6",
-      "public_sha256": "2cc3d92609161f7ca600a4a1bfc1dce86373b80586721bf1ea1dd941af1d192a",
+      "public_sha256": "87dd8af881576dd227a8628ebab687940a5bce84da907d0f43cbfab8d3d170a5",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1117,7 +1117,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/layout_refinement.py",
       "stage": "statistical_visualization",
       "original_sha256": "bef00e7481829b012ccf8f106a6fd1855cd0be011e81fface8d510fa8e8148ee",
-      "public_sha256": "cc59a6ce0a4acdc9eb2140e2ed2482a5f16040513cb967c0c64304a916c76b35",
+      "public_sha256": "10f495763299cff39a8821a585ef854a4c029a63942030c2fd9d7b4367da3d73",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1127,7 +1127,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/figure_code/map_norms.py",
       "stage": "statistical_visualization",
       "original_sha256": "ae648b2c1a7f83acb468a88da935f695d65db6b99a0e14bb3181560e03bef13a",
-      "public_sha256": "d157c00fbefa4f55e3514959beaac276172acd23631773ce1b06ed1bcef58c87",
+      "public_sha256": "eae673a868af0d15da5cdf4398d91785de22bcc6b4a5030ab4e422102e848350",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1137,7 +1137,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/prepare_common_planning.py",
       "stage": "model_and_analysis",
       "original_sha256": "27fe16c0420984d57a992ed3f0ee064f0ff387bc80b4d53cce911728c960fc9f",
-      "public_sha256": "a0e84aa797e2956b54c55cc5ba8f6aeaa16f8ba3348a7cd06e0d5f958fce7df4",
+      "public_sha256": "2a40aa4ff9904c10d1bc2f30c28e93e55b3faa4096c2c97da0eed99546a899fa",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1147,7 +1147,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/prepare_video8.py",
       "stage": "model_and_analysis",
       "original_sha256": "030d53ed0f304e06d2ef3a04efbc6a2eeba9203c06ec525444459ae26831ca13",
-      "public_sha256": "e3d62013a4ea5f13ca84ca256f47f53fe5cacddf3f48172d22efc9c604ceb178",
+      "public_sha256": "77b843bc59687fc7ebf9c2366688cedbd374463c9f03ff273a40383ae505b45f",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1157,7 +1157,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/replay_and_score.py",
       "stage": "model_and_analysis",
       "original_sha256": "1521e1b2b2d452d63ce1ca30e44b9feb5e5de22c8a65d9d7b0b60a3df7fc5a36",
-      "public_sha256": "8d616e400e8cbf6ddea98900d323c41cdd518ccc226db27c3126cbbac5aa33cc",
+      "public_sha256": "78d4dd1ad08f66d4c45ec219c19780935da66e71d8098877ad4cb3408a5dbc11",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1167,7 +1167,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/replay_and_score_global.py",
       "stage": "model_and_analysis",
       "original_sha256": "75d3c341347cd0b946d0261760a0270bd8ccf7633acdd18835515fb607d63469",
-      "public_sha256": "855eac1a840890e1c13a05f2619d297dae67c80709ce17d9d28d00e0e8df8744",
+      "public_sha256": "5e5c802f5004554405a7e24f9d76d12996a913c9fbe81f0c8a4de18b42aa75d4",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1177,7 +1177,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/replay_explanations.py",
       "stage": "model_and_analysis",
       "original_sha256": "fc7364f2bc2e44fd68a366f26d8854f8108858b6eb6a2e181e667a5727bbce48",
-      "public_sha256": "8c95ca1817cf623a5a5bd0084cc15f19818e0bfe709d04170986cd02c587121c",
+      "public_sha256": "d0410b0481efb80bfb8da4dc9003d5006a27b118b3885ae64a63e6c309c18c9b",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1187,7 +1187,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/replay_global_derived.py",
       "stage": "model_and_analysis",
       "original_sha256": "6c00feba6e172a3464fac9fd08af20c305df5c0322834527001f8cd6c97b665d",
-      "public_sha256": "cfb9d4c4352f3d88e7a13c35a5f83d369d4ab1931acca801f5584578a68a84be",
+      "public_sha256": "be250035dfec150a1da7787cb0ee51345b7adc27dd2fb1efa7a04cb458071201",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1197,7 +1197,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/replay_global_planning_only.py",
       "stage": "model_and_analysis",
       "original_sha256": "e07884b3b242815eb04ee3ba1d6f5f05ce1830dc6b2ba3ed52924f370a34f272",
-      "public_sha256": "4f0ce260e0b6f5d6259c44f0238d73280f8c3090d72ecae65eb127ac9ce3fa47",
+      "public_sha256": "6aa6fdd0de1a485c6ce5013a6ff6575f473db8cb199952f3d4275f75e012c7fd",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1207,7 +1207,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/replay_numeric_ig.py",
       "stage": "model_and_analysis",
       "original_sha256": "86497db55a7a85507d980de070ffa64ba86e8632cf91344b0544571c5f992574",
-      "public_sha256": "3daf85b52e681dcc1ab3b2d9be60ec1bb76a2584eeb5b0d680a33137934e99a0",
+      "public_sha256": "e84de51b5d397aef2cabe7212521b5f12eb4c9bcc932b950abcaddfac00d54cc",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1217,7 +1217,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/replay_planning.py",
       "stage": "model_and_analysis",
       "original_sha256": "49ae41587293dad3aab66111e104655d57453cd6f0933799cbfd9719068e14c4",
-      "public_sha256": "2603b249a505cde2a2afa03dc56892732086b7d904e900f8f6217fe1161b7b1e",
+      "public_sha256": "e664deae1d84f8bee374239b8362ce6ca291d6f0b50a8a4cf29a3f653cf32c41",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1227,7 +1227,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/run_global_video8.py",
       "stage": "model_and_analysis",
       "original_sha256": "a46d6cb8b61c31d3cc802e32f1d4cbac7b8808610ee7b0cc8e3b0f1b707373a6",
-      "public_sha256": "82862a64cbd46940108ca7912282ca7598562a4dddf4b8b509f5203768948294",
+      "public_sha256": "f4a7d9d2b1d92b2badf59921577ba3d435e9806f5d27bba48ed15f37adbf41f1",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1237,7 +1237,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/run_matched_partition.py",
       "stage": "model_and_analysis",
       "original_sha256": "bba42557b86b1a84179df1e80a3cae5c2390847065c34d96c53eadacb9eee6a5",
-      "public_sha256": "7bf070f90d8057088a6181c8c22e3d09b673f17da654f08bd9537e1c14802178",
+      "public_sha256": "d1c468e7afacfbfc177267b00f24556dc877a0c38c428a82f25af65c31d07275",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1247,7 +1247,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/run_matched_video8.py",
       "stage": "model_and_analysis",
       "original_sha256": "42864ba8f8217e350a070be6e59f7bf24826053d5c342a1e504a12d5f8d2ba40",
-      "public_sha256": "bdc4abc3ea341ed0561b7fea1ebab593c9d4b8d5aea00ddd265f91ab927c2fc1",
+      "public_sha256": "eb6657506386c4cc31ec517a6e3b27f6010d99d11fe229a8d154753b7b93a0dc",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1257,7 +1257,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/run_new_residual.py",
       "stage": "model_and_analysis",
       "original_sha256": "c1e5363ce865fb5cc07550f48542076848a9507b061963b494529a33e523d48c",
-      "public_sha256": "ad027a01bd2e926aed947420b2671d39d158b65d92068e662a7c1a518b514775",
+      "public_sha256": "5d1cb8ae3058c61b2d757c9f2d460998a4d009e6e8db6e321ac0a909aec98023",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1267,7 +1267,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/run_video8.py",
       "stage": "model_and_analysis",
       "original_sha256": "ce25e631119c0e416d19bb8e76c23d6d5b6c4bcd27c4d357df551f5683156cfc",
-      "public_sha256": "87e7d3fd59d6bd5bc8bd88009d3b2732005e4409845958a7d7b3cce2694ba99d",
+      "public_sha256": "bdff142cb5dd548e4575862d2582f88810c39e8663d9b4364a9fabfc6e3dd795",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
@@ -1277,7 +1277,7 @@
       "path": "workflow_workspace/video8_alignment_20261208/score_all_cached_frames.py",
       "stage": "model_and_analysis",
       "original_sha256": "fac4d5346a7912df6cfc757444bc6cb4826c2f66705bc51cc73937aeea262826",
-      "public_sha256": "3b4994634f36346b150cb7be07a225c9d2801d7ee7bcb6cdbb32d65d1411692b",
+      "public_sha256": "2b9605afec5babdbc58caffd64ae5ec09112d2ad9805e72d2c0a6df6e9ca280d",
       "transforms": [
         "AST formatting",
         "local absolute paths parameterised; no scientific numerical expressions intentionally changed"
