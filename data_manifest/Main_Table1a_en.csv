@@ -1,9 +1,9 @@
 Domain,Data sources,Mining method,Objective O,Subjective S,Gap D
-Natural space,Street views; land cover; Maps/Flickr text,UPerNet–Swin; zonal summaries; text appraisal,"Green, canopy and water fractions; visible green–blue share",Abundant versus absent vegetation and water,D1=S1−O1
-Urban form,Street views; census/land cover; Maps/Flickr text,UPerNet–Swin; density/cover summaries; text appraisal,"Housing/population density, imperviousness, visible buildings and sky",Open versus crowded spatial experience,D2=S2−O2
-Walkability,Street views; annual OSM network; Maps/Flickr text,UPerNet–Swin; pedestrian-network connectivity; text appraisal,"Connected walking nodes, intersections, walking-edge length and surface share","Walking ease, continuity or obstruction",D3=S3−O3
-Safety,Chicago incident records; Maps/Flickr text,Geocoded incident aggregation; attribute-specific text appraisal,Reported incident and interpersonal-violence densities,Safety versus danger and disorder,D4=S4−O4
-Vitality,Annual OSM activity venues; Maps/Flickr text,Opportunity density and Shannon diversity; text appraisal,Activity-opportunity density and four-group diversity,Lively versus inactive local experience,D6=S6−O6
-Heat,Landsat surface temperature; Maps/Flickr text,Summer mean/P90 temperature; quality filtering; text appraisal,Mean and 90th-percentile land-surface temperature,Thermal comfort versus oppressive heat,D7=S7−O7
-Air quality,EPA AQS monitoring; Maps/Flickr text,Annual inverse-distance-weighted concentrations; text appraisal,"NO₂, O₃ and PM₂.₅ concentrations",Clean versus polluted air experience,D8=S8−O8
-Traffic,Regional traffic records; Maps/Flickr text,Annual regional mean-speed inversion; text appraisal,Inverse regional mean speed,Traffic ease versus congestion and disturbance,D10=S10−O10
+Natural space,Street views; land cover,UPerNet–Swin; zonal summaries,"Green, canopy and water fractions; visible green–blue share",Abundant versus absent vegetation and water,D1
+Urban form,Street views; census; land cover,UPerNet–Swin; density/cover summaries,Housing density; population density; impervious fraction; visible buildings and sky,Open versus crowded spatial experience,D2
+Walkability,Street views; annual OSM,UPerNet–Swin; walking-network analysis,"Connected walking nodes, intersections, walking-edge length and surface share","Walking ease, continuity or obstruction",D3
+Safety,Chicago incident records,Geocoding and incident aggregation,Reported incident and interpersonal-violence densities,Safety versus danger and disorder,D4
+Vitality,Annual OSM venues,Opportunity density; Shannon diversity,Activity-opportunity density and four-group diversity,Lively versus inactive local experience,D6
+Heat,Landsat,Summer mean/P90; quality filtering,Mean and 90th-percentile land-surface temperature,Thermal comfort versus oppressive heat,D7
+Air quality,EPA AQS,Annual IDW concentrations,"NO₂, O₃ and PM₂.₅ concentrations",Clean versus polluted air experience,D8
+Traffic,Regional traffic records,Inverse annual mean speed,Inverse regional mean speed,Traffic ease versus congestion and disturbance,D10
